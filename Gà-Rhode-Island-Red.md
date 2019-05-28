@@ -17,6 +17,7 @@ Bantam Rhode Island Reds : Chúng tồn tại, nhưng không phổ biến ở th
 Trọng lượng : Một con gà trống lớn nặng khoảng 8,5 lb và một con gà mái sẽ đạt khoảng 6,5 lb. Giống hoa hồng có trọng lượng nhẹ hơn một chút so với lược đơn. Gà rừng nặng khoảng 2,1 lb đối với gà trống và khoảng 1,9 lb đối với gà mái.
 Đẻ trứng : Có lẽ là lớp tốt nhất trong số các giống gà mục đích kép.
 Gà con : Có màu nâu nhạt.
+
 ==>> Xem thêm các loại [thuốc gà đá tốt nhất hiện nay](https://thuocgavip.com)
 
 Hành vi / Tính khí
@@ -39,4 +40,5 @@ Họ dường như phát triển mạnh ở bất cứ nơi nào họ đi, khoan
 Đó là sự thật. Họ dường như không bị nóng hoặc lạnh, nhưng điều đó không có nghĩa là họ không yêu cầu hoàn toàn đúng chỗ ở và chăm sóc – đó là điều quan trọng.
 
 Những con chim tuyệt vời này đã để lại dấu ấn của họ trên thế giới gia cầm. Bây giờ họ là một trụ cột ánh sáng nổi tiếng trong ngành công nghiệp đẻ trứng.
+
 Nguồn: [https://thuocgavip.com/ga-rhode-island-red](https://thuocgavip.com/ga-rhode-island-red)
